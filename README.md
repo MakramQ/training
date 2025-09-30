@@ -1,43 +1,33 @@
-# Mart.ps Cypress Automation Suite (TypeScript)
+📌 Project Overview
+This project is an automation test suite created with Cypress to test basic features of an e-commerce website (example: mart.ps).
+It covers core functionalities such as login, checkout, filters, and sorting.
 
-This repository is a starter Cypress + TypeScript test suite aimed at automating basic e2e flows for mart.ps.
 
-## Requirements
-- Node.js (16+ recommended)
-- npm
+🚀 Features
+Written in JavaScript with Cypress.
+Covers functional test cases:
+✅ Login functionality
+✅ Checkout process
+✅ Filtering products
+✅ Sorting products
 
-## Setup
-1. Extract the project folder.
-2. In project root, install dependencies:
-   ```bash
-   npm install
-   ```
-3. Open Cypress Test Runner:
-   ```bash
-   npx cypress open
-   ```
-   or run headless:
-   ```bash
-   npx cypress run
-   ```
 
-## Structure
-- `cypress/e2e/mart.cy.ts` - Example tests (home, search, product, add to cart)
-- `cypress/fixtures` - sample test data
-- `cypress/support` - custom commands & setup
-- `cypress.config.ts` - Cypress configuration
+🛠️ Installation & Setup
+Clone or download this repository.
+Open a terminal inside the project folder.
 
-## Notes
-- Selectors used in tests are intentionally generic to work across typical e-commerce sites.
-- You may need to update selectors to match mart.ps actual DOM structure.
-- To run a single spec:
-  ```bash
-  npx cypress run --spec "cypress/e2e/mart.cy.ts"
-  ```
+Install dependencies:
+npm install
+Run Cypress Test Runner:
+npx cypress open
 
-## Additional tests added
-- `cypress/e2e/auth.cy.ts` - Auth tests (login positive/negative)
-- `cypress/e2e/checkout.cy.ts` - Checkout flow
-- `cypress/e2e/filters_sorting.cy.ts` - Filters and sorting tests
+or run tests in headless mode:
+npx cypress run
 
-Note: Selectors in tests are intentionally generic; update them to match mart.ps DOM for reliable runs.
+
+
+✅ Test Cases Covered
+Login: Valid login, invalid login, missing credentials.
+Checkout: Add to cart, proceed to checkout, confirm order.
+Filters: Apply category and price filters.
+Sorting: Sort by price, name, and relevance.
