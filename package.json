@@ -1,0 +1,18 @@
+{
+  "name": "mart-automation-suite",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "lint": "eslint 'cypress/**/*.{ts,js}' || true"
+  },
+  "devDependencies": {
+    "cypress": "^12.0.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0",
+    "@types/mocha": "^9.0.0",
+    "ts-node": "^10.0.0"
+  }
+}
