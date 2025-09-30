@@ -1,33 +1,33 @@
-📌 Project Overview
-This project is an automation test suite created with Cypress to test basic features of an e-commerce website (example: mart.ps).
-It covers core functionalities such as login, checkout, filters, and sorting.
+## 📌 Project Overview
+This project is an **automation test suite** created with [Cypress] to test basic features of the e-commerce website **mart.ps**.  
+It demonstrates end-to-end functional testing including login, checkout, filters, and sorting.  
 
 
-🚀 Features
-Written in JavaScript with Cypress.
-Covers functional test cases:
-✅ Login functionality
-✅ Checkout process
-✅ Filtering products
-✅ Sorting products
+## 🚀 Features
+- Written in **JavaScript** using Cypress.  
+- End-to-End test cases:  
+  - ✅ Login (valid/invalid credentials)  
+  - ✅ Checkout process  
+  - ✅ Product filtering (category, price)  
+  - ✅ Product sorting (price, name, relevance)  
 
 
-🛠️ Installation & Setup
-Clone or download this repository.
-Open a terminal inside the project folder.
+## ✅ Test Cases Covered
+- **Login**  
+  - Valid login  
+  - Invalid login  
+  - Missing credentials  
 
-Install dependencies:
-npm install
-Run Cypress Test Runner:
-npx cypress open
+- **Checkout**  
+  - Add product to cart  
+  - Proceed to checkout  
+  - Place order successfully  
 
-or run tests in headless mode:
-npx cypress run
+- **Filters**  
+  - Apply category filter  
+  - Apply price filter  
 
-
-
-✅ Test Cases Covered
-Login: Valid login, invalid login, missing credentials.
-Checkout: Add to cart, proceed to checkout, confirm order.
-Filters: Apply category and price filters.
-Sorting: Sort by price, name, and relevance.
+- **Sorting**  
+  - Sort by price (low → high, high → low)  
+  - Sort by name  
+  - Sort by relevance  
